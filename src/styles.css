@@ -1,0 +1,223 @@
+/* ===============================
+   Global Dark Theme
+=============================== */
+:root {
+  --bg-color: #121212;
+  --surface-color: #1e1e1e;
+  --primary-color: #e50914; /* Netflix red */
+  --secondary-color: #b3b3b3;
+  --text-color: #ffffff;
+  --muted-color: #aaaaaa;
+  --glass: rgba(255, 255, 255, 0.1);
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===============================
+   Navbar
+=============================== */
+.navbar {
+  background-color: var(--surface-color) !important;
+}
+
+.navbar .navbar-brand {
+  color: var(--primary-color);
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.navbar .form-control-dark {
+  background-color: var(--surface-color);
+  border: 1px solid var(--muted-color);
+  color: var(--text-color);
+}
+
+.navbar .form-control-dark::placeholder {
+  color: var(--muted-color);
+}
+
+.navbar .btn-outline-light {
+  color: var(--text-color);
+  border-color: var(--muted-color);
+}
+
+.navbar .btn-outline-light:hover {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  color: #fff;
+}
+
+/* ===============================
+   Movie Cards
+=============================== */
+.movie-card {
+  background-color: var(--surface-color);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-card .movie-thumb {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.movie-card div {
+  color: var(--text-color);
+}
+
+.movie-card .badge {
+  background-color: var(--primary-color);
+  color: #fff;
+}
+
+/* ===============================
+   Buttons
+=============================== */
+.btn-warning {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  color: #fff;
+}
+
+.btn-warning:hover {
+  background-color: #b00710;
+  border-color: #b00710;
+}
+
+/* ===============================
+   Inputs & Forms
+=============================== */
+input,
+textarea,
+select {
+  background-color: var(--surface-color);
+  border: 1px solid var(--muted-color);
+  color: var(--text-color);
+  border-radius: 5px;
+  padding: 0.5rem;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--muted-color);
+}
+
+/* ===============================
+   Suggestions Dropdown
+=============================== */
+.suggestions {
+  background-color: var(--surface-color);
+  border: 1px solid var(--muted-color);
+  border-radius: 5px;
+  max-height: 400px;
+  overflow-y: auto;
+  width: 100%;
+}
+
+.suggestion-item:hover {
+  background-color: rgba(255, 0, 20, 0.2);
+}
+
+/* ===============================
+   Carousel Sections
+=============================== */
+.section-title {
+  color: var(--text-color);
+  margin-bottom: 10px;
+}
+
+.d-flex.overflow-auto {
+  scroll-behavior: smooth;
+}
+
+.carousel-arrow {
+  background-color: rgba(0, 0, 0, 0.5);
+  border: none;
+  color: var(--text-color);
+  font-size: 1.5rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.carousel-arrow:hover {
+  background-color: var(--primary-color);
+}
+
+/* ===============================
+   Movie Details Page
+=============================== */
+.container img {
+  border-radius: 8px;
+}
+
+.container h2,
+.container h4 {
+  color: var(--text-color);
+}
+
+.container p {
+  color: var(--muted-color);
+}
+
+.ReviewBox {
+  background-color: var(--surface-color);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+  color: var(--text-color);
+}
+
+/* ===============================
+   Scrollbar Styling
+=============================== */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface-color);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--muted-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-color);
+}
+
+/* ===============================
+   Loading Spinner
+=============================== */
+.spinner-border {
+  border: 0.25em solid var(--muted-color);
+  border-top: 0.25em solid var(--primary-color);
+}
+
+/* ===============================
+   Responsive Adjustments
+=============================== */
+@media (max-width: 768px) {
+  .movie-card {
+    width: 120px !important;
+  }
+  .navbar .form-control-dark {
+    width: 150px;
+  }
+}
